@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIOS - All In One Solutions</title>
+
+<!-- SEO -->
+<meta name="description" content="AIOS - All In One Solutions: layanan hukum, properti, ekspor, dan perizinan lengkap.">
+<meta name="keywords" content="AIOS, hukum, properti, ekspor, perizinan, jasa">
+<meta property="og:title" content="AIOS - All In One Solutions">
+<meta property="og:image" content="hero.jpg">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+/* ===================== GLOBAL STYLE ===================== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f7f7;
+}
+.navbar-
+
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.hero {
+    background: url('https://images.unsplash.com/photo-1521790945508-bf2a36314e85?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero h1 {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+.section-title {
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Card hover effect */
+.service-card {
+    transition: .3s;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Input styling */
+input, select, textarea {
+    border-radius: 8px !important;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: #bbb;
+}
+
+/* Hide all sections first */
+section.page-section {
+    display: none;
+}
+
+/* Show active */
+section.active {
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="#" onclick="showPage('home')">AIOS</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a onclick="showPage('home')" class="nav-link">Home</a></li>
+                <li class="nav-item"><a onclick="showPage('layanan')" class="nav-link">Layanan</a></li>
+                <li class="nav-item"><a onclick="showPage('properti')" class="nav-link">Properti</a></li>
+                <li class="nav-item"><a onclick="showPage('perizinan')" class="nav-link">Perizinan</a></li>
+                <li class="nav-item"><a onclick="showPage('ekspor')" class="nav-link">Ekspor</a></li>
+                <li class="nav-item"><a onclick="showPage('posting')" class="nav-link">Posting</a></li>
+                <li class="nav-item"><a onclick="showPage('tentang')" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a onclick="showPage('kontak')" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===================== HOME ===================== -->
+<section id="home" class="page-section active">
+<header class="hero text-white text-center">
+    <div>
+        <h1 class="display-3 fw-bold">AIOS — All In One Solutions</h1>
+        <p class="lead">Layanan Hukum • Properti • Perizinan • Ekspor</p>
+        <a onclick="showPage('layanan')" class="btn btn-primary btn-lg me-2">Pelajari Layanan</a>
+        <a href="https://wa.me/6281234567890?text=Halo%20AIOS" class="btn btn-success btn-lg">WhatsApp</a>
+    </div>
+</header>
+</section>
+
+<!-- ===================== LAYANAN ===================== -->
+<section id="layanan" class="page-section container py-5">
+<h2 class="section-title text-center">Layanan AIOS</h2>
+<div class="row g-4">
+
+    <div class="col-md-3">
+        <div class="card service-card">
+            <img src="https://source.unsplash.com/400x300?law" class="card-img-top">
+            <div class="card-body">
+                <h5>Bantuan Hukum</h5>
+                <p>Konsultasi hukum via WhatsApp & form tanya jawab.</p>
+                <button class="btn btn-outline-primary w-100" onclick="showPage('hukum')">Detail</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card service-card">
+            <img src="https://source.unsplash.com/400x300?house" class="card-img-top">
+            <div class="card-body">
+                <h5>Properti</h5>
+                <p>Jual beli properti dengan sistem listing.</p>
+                <button class="btn btn-outline-primary w-100" onclick="showPage('properti')">Detail</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card service-card">
+            <img src="https://source.unsplash.com/400x300?permit" class="card-img-top">
+            <div class="card-body">
+                <h5>Perizinan</h5>
+                <p>Urus SIUP, IMB, PIRT, izin ekspor, dan lainnya.</p>
+                <button class="btn btn-outline-primary w-100" onclick="showPage('perizinan')">Detail</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card service-card">
+            <img src="https://source.unsplash.com/400x300?export" class="card-img-top">
+            <div class="card-body">
+                <h5>Ekspor</h5>
+                <p>Marketplace penjual & pembeli ekspor.</p>
+                <button class="btn btn-outline-primary w-100" onclick="showPage('ekspor')">Detail</button>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ===================== BANTUAN HUKUM ===================== -->
+<section id="hukum" class="page-section container py-5">
+<h2 class="section-title">Bantuan Hukum</h2>
+
+<div class="card p-4 shadow-sm">
+    <h5>Konsultasi via WhatsApp</h5>
+    <p>Klik tombol di bawah untuk konsultasi cepat.</p>
+    <a class="btn btn-success" href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20konsultasi%20hukum">
+        <i class="bi bi-whatsapp"></i> Konsultasi Sekarang
+    </a>
+</div>
+
+<hr>
+
+<h5 class="mt-4">Form Pertanyaan Hukum</h5>
+<form onsubmit="sendInbox(event)">
+    <input class="form-control mb-2" id="namaInbox" placeholder="Nama" required>
+    <input class="form-control mb-2" id="emailInbox" placeholder="Email" required>
+    <textarea class="form-control mb-2" id="pesanInbox" placeholder="Pertanyaan hukum..." required></textarea>
+    <button class="btn btn-primary w-100">Kirim Pertanyaan</button>
+</form>
+</section>
+
+<!-- ===================== PROPERTI ===================== -->
+<section id="properti" class="page-section container py-5">
+<h2 class="section-title">Listing Properti</h2>
+
+<div class="row g-4" id="propertyList">
+    <!-- Inject via JS -->
+</div>
+
+<button class="btn btn-primary mt-4" onclick="showPage('posting')">
+    + Posting Properti
+</button>
+</section>
+
+<!-- ===================== PERIZINAN ===================== -->
+<section id="perizinan" class="page-section container py-5">
+<h2 class="section-title">Jasa Perizinan</h2>
+
+<div class="card p-4 shadow-sm">
+<form onsubmit="submitPermit(event)">
+    <input class="form-control mb-2" placeholder="Nama Lengkap" id="permitNama" required>
+    <input class="form-control mb-2" placeholder="Instansi / UMKM" id="permitInstansi" required>
+    <select class="form-control mb-2" id="permitJenis" required>
+        <option value="">Pilih Jenis Perizinan</option>
+        <option>SIUP</option>
+        <option>IMB</option>
+        <option>PIRT</option>
+        <option>Izin Ekspor</option>
+    </select>
+    <input type="file" class="form-control mb-2" id="permitFile" required>
+    <button class="btn btn-primary w-100">Kirim Permohonan</button>
+</form>
+</div>
+</section>
+
+<!-- ===================== EKSPOR ===================== -->
+<section id="ekspor" class="page-section container py-5">
+<h2 class="section-title">Marketplace Ekspor</h2>
+
+<div id="exportList" class="row g-4">
+    <!-- Inject via JS -->
+</div>
+
+<button class="btn btn-primary mt-4" onclick="showPage('posting')">
+    + Posting Produk Ekspor
+</button>
+</section>
+
+<!-- ===================== POSTING ===================== -->
+<section id="posting" class="page-section container py-5">
+<h2 class="section-title">Buat Posting Baru</h2>
+
+<form onsubmit="submitPosting(event)">
+    <input class="form-control mb-2" id="postJudul" placeholder="Judul" required>
+    <textarea class="form-control mb-2" id="postDesk" placeholder="Deskripsi" required></textarea>
+    <input class="form-control mb-2" id="postHarga" placeholder="Harga" required>
+    <input type="file" class="form-control mb-2" id="postFoto" required>
+    <button class="btn btn-success w-100">Kirim Posting</button>
+</form>
+</section>
+
+<!-- ===================== TENTANG ===================== -->
+<section id="tentang" class="page-section container py-5">
+<h2 class="section-title">Tentang AIOS</h2>
+<p>AIOS (All In One Solutions) adalah platform layanan terpadu: hukum, properti, ekspor, dan perizinan, dibuat agar masyarakat mendapat layanan profesional dalam satu tempat.</p>
+</section>
+
+<!-- ===================== KONTAK ===================== -->
+<section id="kontak" class="page-section container py-5">
+<h2 class="section-title">Kontak Kami</h2>
+<form>
+    <input class="form-control mb-2" placeholder="Nama">
+    <input class="form-control mb-2" placeholder="Email">
+    <textarea class="form-control mb-2" placeholder="Pesan"></textarea>
+    <button class="btn btn-primary w-100">Kirim</button>
+</form>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="py-4 text-center mt-5">
+    © 2025 AIOS — All In One Solutions
+</footer>
+
+<!-- ===================== JS ===================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// PAGE SWITCHER
+function showPage(id) {
+    document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    window.scrollTo(0,0);
+}
+
+// MOCK DATA PROPERTI
+const propertyData = [
+    {judul:"Rumah Minimalis", harga:"350 juta", img:"https://source.unsplash.com/400x300?home"},
+    {judul:"Tanah Kavling", harga:"150 juta", img:"https://source.unsplash.com/400x300?land"},
+];
+
+function loadProperties(){
+    let html="";
+    propertyData.forEach(p=>{
+        html += `
+        <div class="col-md-4">
+            <div class="card service-card">
+                <img src="${p.img}" class="card-img-top">
+                <div class="card-body">
+                    <h5>${p.judul}</h5>
+                    <p>Harga: ${p.harga}</p>
+                </div>
+            </div>
+        </div>`;
+    });
+    document.getElementById("propertyList").innerHTML = html;
+}
+loadProperties();
+
+// EKSPOR DATA
+const exportData = [
+    {judul:"Kopi Robusta", harga:"$4/kg", img:"https://source.unsplash.com/400x300?coffee"},
+    {judul:"Jahe Merah", harga:"$3/kg", img:"https://source.unsplash.com/400x300?ginger"},
+];
+
+function loadExports(){
+    let html="";
+    exportData.forEach(p=>{
+        html += `
+        <div class="col-md-4">
+            <div class="card service-card">
+                <img src="${p.img}" class="card-img-top">
+                <div class="card-body">
+                    <h5>${p.judul}</h5>
+                    <p>Harga: ${p.harga}</p>
+                </div>
+            </div>
+        </div>`;
+    });
+    document.getElementById("exportList").innerHTML = html;
+}
+loadExports();
+
+// FORM
+function sendInbox(e){
+    e.preventDefault();
+    alert("Pertanyaan hukum berhasil dikirim!");
+}
+
+function submitPermit(e){
+    e.preventDefault();
+    alert("Permohonan perizinan terkirim.");
+}
+
+function submitPosting(e){
+    e.preventDefault();
+    alert("Posting berhasil dikirim (pending admin).");
+}
+</script>
+
+</body>
+</html>
